@@ -1,0 +1,122 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#fafafa;
+  color:#222;
+  direction:rtl;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+ul{
+  list-style:none;
+}
+
+.container{
+  width:90%;
+  max-width:1400px;
+  margin:auto;
+}
+
+.landingSection{
+  background-color: #EDEDED;
+}
+
+/* ===== Section Title ===== */
+
+.sectionTitle{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+    margin-bottom:55px;
+    flex-wrap:wrap;
+}
+
+.sectionTitle span{
+
+    padding:7px 18px;
+
+    border:1.5px solid #d8dee3;
+
+    border-radius:50px;
+
+    color:#2e7d32;
+
+    font-size:13px;
+
+    font-family:"Vazir";
+
+    background:#fff;
+}
+
+.sectionTitle h2{
+
+    font-size:40px;
+
+    font-family:"VazirB";
+
+    color:#222;
+
+    line-height:1.5;
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width:992px){
+
+.sectionTitle{
+
+    gap:12px;
+
+    margin-bottom:40px;
+}
+
+.sectionTitle h2{
+
+    font-size:32px;
+}
+
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width:576px){
+
+.sectionTitle{
+
+    flex-direction:column;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+    text-align:center;
+}
+
+.sectionTitle span{
+
+    font-size:12px;
+
+    padding:6px 15px;
+}
+
+.sectionTitle h2{
+
+    font-size:24px;
+
+    line-height:1.7;
+}
+
+}

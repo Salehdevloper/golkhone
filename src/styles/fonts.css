@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Yekan";
+  src: url("../assets/fonts/Yekan.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Tanha";
+  src: url("../assets/fonts/Tanha.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/Roboto-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("../assets/fonts/Vazir.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "VazirB";
+  src: url("../assets/fonts/Vazir-Bold.ttf") format("truetype");
+}
+
+body{
+  font-family: "Vazir";
+}

@@ -1,0 +1,8 @@
+.breadcrumb{
+  padding:25px 0;
+}
+
+.breadcrumb .container{
+  display:flex;
+  gap:10px;
+}
