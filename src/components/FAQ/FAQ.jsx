@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Faq.css";
+import "./FAQ.css";
 
 import { FaPlus, FaMinus } from "react-icons/fa6";
 
