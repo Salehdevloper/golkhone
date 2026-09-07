@@ -1,0 +1,197 @@
+.productSearchPage {
+
+  width: 100%;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 35px 5% 80px;
+
+  min-height: 600px;
+
+}
+
+
+/* =================================
+   BREADCRUMB
+================================= */
+
+.productSearchBreadcrumb {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 25px;
+
+  color: #999;
+
+  font-size: 13px;
+
+}
+
+.productSearchBreadcrumb button {
+
+  border: none;
+
+  background: none;
+
+  color: #2e7d32;
+
+  font-family: inherit;
+
+  cursor: pointer;
+
+}
+
+.productSearchBreadcrumb strong {
+
+  color: #222;
+
+}
+
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.backHomeButton {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 11px 18px;
+
+  margin-bottom: 35px;
+
+  border: 1px solid #dfe8df;
+
+  border-radius: 50px;
+
+  background: transparent;
+
+  color: #2e7d32;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .3s ease;
+
+}
+
+.backHomeButton:hover {
+
+  background: #2e7d32;
+
+  color: #fff;
+
+  border-color: #2e7d32;
+
+  transform: translateX(4px);
+
+}
+
+
+/* =================================
+   PRODUCT
+================================= */
+
+.searchedProduct {
+
+  width: 100%;
+
+  max-width: 380px;
+
+  margin: 0 auto;
+
+}
+
+
+/* =================================
+   NOT FOUND
+================================= */
+
+.productSearchNotFound {
+
+  min-height: 600px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 20px;
+
+}
+
+.productSearchNotFound h2 {
+
+  color: #333;
+
+}
+
+.productSearchNotFound button {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 12px 20px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: #2e7d32;
+
+  color: #fff;
+
+  font-family: inherit;
+
+  cursor: pointer;
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+  .productSearchPage {
+
+    padding:
+      25px 15px 60px;
+
+  }
+
+  .productSearchBreadcrumb {
+
+    font-size: 11px;
+
+  }
+
+  .searchedProduct {
+
+    max-width: 100%;
+
+  }
+
+}

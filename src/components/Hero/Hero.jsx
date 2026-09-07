@@ -2,6 +2,7 @@ import "./Hero.css";
 import HeroImg from "../../assets/images/hero.png"
 import Categories from "../Categories/Categories"
 import { AiOutlineDoubleLeft } from "react-icons/ai";
+import { Link } from "react-router-dom";
 
 function Hero() {
   return (
@@ -25,10 +26,14 @@ function Hero() {
           </p>
 
     
-           <button className="heroBtn">
-           <a href="#"> شروع یک خرید جذاب</a>
-          <AiOutlineDoubleLeft/>
-          </button>
+           <Link
+  to="/shop"
+  className="heroBtn"
+>
+  شروع یک خرید جذاب
+
+  <AiOutlineDoubleLeft />
+</Link>
   
 
         </div>

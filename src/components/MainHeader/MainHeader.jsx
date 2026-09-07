@@ -66,15 +66,38 @@ function MainHeader() {
                 </Link>
 
                 <Link
-                  to="/category/cactus"
+                to="/category/fruittree"
                 >
-                  کاکتوس
+                 درخت میوه
                 </Link>
-
+                
                 <Link
-                to="/category/ornamental"
+                to="/category/ornamentaltree"
                 >
-                  گل های زینتی و بیرونی
+                 درخت زینتی
+                </Link>
+                
+                <Link
+                to="/category/pine"
+                >
+                  کاج
+                </Link>
+                
+                <Link
+                to="/category/goldan"
+                >
+                  گلدان و خاک
+                </Link>
+                
+                <Link
+                to="/category/planthealth"
+                >
+                  سلامت گیاهان
+                </Link>
+                <Link
+                to="/category/accessories"
+                >
+                   لوازم جانبی
                 </Link>
               </div>
 
@@ -102,9 +125,9 @@ function MainHeader() {
 
             <div>
 
-              <p>09120000000</p>
+              <p>09194500623</p>
 
-              <p>02112345678</p>
+              <p>09220281861</p>
 
             </div>
 

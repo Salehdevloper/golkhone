@@ -1,0 +1,425 @@
+/* =========================================
+   WHATSAPP POPUP
+========================================= */
+
+.whatsappPopup {
+
+  position: fixed;
+
+  right: 28px;
+  bottom: 28px;
+
+  width: 320px;
+
+  padding: 18px;
+
+  background:
+    rgba(255, 255, 255, 0.96);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border:
+    1px solid rgba(46, 125, 50, 0.15);
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.16);
+
+  z-index: 9999;
+
+  animation:
+    whatsappPopupIn
+    0.55s cubic-bezier(.2,.8,.2,1);
+}
+
+
+/* =========================================
+   POPUP ANIMATION
+========================================= */
+
+@keyframes whatsappPopupIn {
+
+  0% {
+
+    opacity: 0;
+
+    transform:
+      translateY(30px)
+      scale(0.92);
+
+  }
+
+  100% {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+/* =========================================
+   CLOSE BUTTON
+========================================= */
+
+.whatsappClose {
+
+  position: absolute;
+
+  top: 9px;
+  left: 9px;
+
+  width: 26px;
+  height: 26px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #f1f3f1;
+
+  color: #777;
+
+  cursor: pointer;
+
+  transition: .25s ease;
+
+  z-index: 5;
+}
+
+.whatsappClose:hover {
+
+  background: #e7e9e7;
+
+  color: #222;
+
+  transform: rotate(90deg);
+
+}
+
+.whatsappClose svg {
+
+  font-size: 11px;
+
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.whatsappPopupContent {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  padding:
+    3px 4px 15px;
+
+}
+
+
+/* =========================================
+   WHATSAPP ICON
+========================================= */
+
+.whatsappIcon {
+
+  flex-shrink: 0;
+
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  background: #25D366;
+
+  color: #fff;
+
+  box-shadow:
+    0 8px 20px rgba(37, 211, 102, .25);
+
+}
+
+.whatsappIcon svg {
+
+  font-size: 25px;
+
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.whatsappText {
+
+  padding-top: 2px;
+
+}
+
+.whatsappText h4 {
+
+  margin: 0 0 5px;
+
+  color: #202620;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+}
+
+.whatsappText p {
+
+  margin: 0;
+
+  color: #777;
+
+  font-size: 11px;
+
+  line-height: 1.8;
+
+}
+
+
+/* =========================================
+   MESSAGE BUTTON
+========================================= */
+
+.whatsappMessageBtn {
+
+  width: 100%;
+
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border: none;
+
+  border-radius: 13px;
+
+  background: #25D366;
+
+  color: #fff;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(37, 211, 102, .2);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    background .25s ease;
+
+}
+
+.whatsappMessageBtn svg {
+
+  font-size: 19px;
+
+}
+
+.whatsappMessageBtn:hover {
+
+  transform: translateY(-2px);
+
+  background: #20bd5a;
+
+  box-shadow:
+    0 12px 25px rgba(37, 211, 102, .3);
+
+}
+
+
+/* =========================================
+   FLOATING BUTTON
+========================================= */
+
+.whatsappFloating {
+
+  position: fixed;
+
+  right: 25px;
+  bottom: 25px;
+
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #25D366;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  z-index: 9998;
+
+  box-shadow:
+    0 10px 30px rgba(37, 211, 102, .3);
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+
+}
+
+.whatsappFloating svg {
+
+  font-size: 30px;
+
+}
+
+.whatsappFloating:hover {
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 14px 35px rgba(37, 211, 102, .4);
+
+}
+
+
+/* =========================================
+   PULSE
+========================================= */
+
+.whatsappPulse {
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 50%;
+
+  border: 2px solid #25D366;
+
+  animation:
+    whatsappPulse 2s infinite;
+
+}
+
+@keyframes whatsappPulse {
+
+  0% {
+
+    transform: scale(1);
+
+    opacity: .7;
+
+  }
+
+  70% {
+
+    transform: scale(1.35);
+
+    opacity: 0;
+
+  }
+
+  100% {
+
+    transform: scale(1.35);
+
+    opacity: 0;
+
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .whatsappPopup {
+
+    right: 15px;
+    left: 15px;
+
+    bottom: 18px;
+
+    width: auto;
+
+    padding: 16px;
+
+    border-radius: 20px;
+
+  }
+
+  .whatsappPopupContent {
+
+    padding-right: 5px;
+
+  }
+
+  .whatsappText h4 {
+
+    font-size: 13px;
+
+  }
+
+  .whatsappText p {
+
+    font-size: 10px;
+
+  }
+
+  .whatsappFloating {
+
+    right: 18px;
+    bottom: 18px;
+
+    width: 54px;
+    height: 54px;
+
+  }
+
+  .whatsappFloating svg {
+
+    font-size: 27px;
+
+  }
+
+}
