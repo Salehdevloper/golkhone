@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import products from "../data/products";
 import categories from "../data/categories";
 
+import OrderSection from "../components/OrderSection/OrderSection";
 import Breadcrumb from "../components/Breadcrumb/Breadcrumb";
 import ProductCard from "../components/ProductCard/ProductCard";
 
@@ -63,7 +64,7 @@ function CategoryPage() {
         </div>
 
       </div>
-
+        <OrderSection />
     </section>
   );
 }

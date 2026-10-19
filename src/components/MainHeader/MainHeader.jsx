@@ -103,17 +103,14 @@ function MainHeader() {
 
             </li>
 
-            <li>
-              <Link to="/about">
-                درباره ما
-              </Link>
-            </li>
+<li>
+  <a href="/#footer">درباره ما</a>
+</li>
 
-            <li>
-              <Link to="/contact">
-                تماس با ما
-              </Link>
-            </li>
+            
+<li>
+  <a href="/#orderSection">تماس با ما</a>
+</li>
 
           </ul>
 

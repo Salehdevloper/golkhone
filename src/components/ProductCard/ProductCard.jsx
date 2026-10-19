@@ -323,11 +323,11 @@ function ProductCard({ product }) {
 
           <div className="productSocial">
 
-            <a href="#" aria-label="WhatsApp">
+            <a href="https://wa.me/989194500623" aria-label="WhatsApp" target="_blank">
               <FaWhatsapp />
             </a>
 
-            <a href="#" aria-label="Telegram">
+            <a href="https://t.me/@Golestane_elia" aria-label="Telegram" target="_blank">
               <FaTelegram />
             </a>
 

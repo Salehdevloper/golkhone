@@ -69,21 +69,57 @@ function MobileMenu({ isOpen, setIsOpen }) {
               <li>
                 <Link
                   onClick={() => setIsOpen(false)}
-                  to="/category/cactus"
+                  to="/category/fruittree"
                 >
-                  کاکتوس
+                  درخت میوه
                 </Link>
               </li>
 
               <li>
                 <Link
                   onClick={() => setIsOpen(false)}
-                  to="/category/ornamental"
+                  to="/category/ornamentaltree"
                 >
-                  گل های زینتی و بیرونی 
+                 درخت زینتی
+                </Link>
+                </li>
+              
+              <li>
+                <Link
+                  onClick={() => setIsOpen(false)}
+                  to="/category/pine"
+                >
+                  کاج
                 </Link>
               </li>
 
+              <li>
+                <Link
+                  onClick={() => setIsOpen(false)}
+                  to="/category/goldan"
+                >
+                  گلدان و خاک
+                </Link>
+
+                </li>
+                
+                <li>
+                <Link
+                  onClick={() => setIsOpen(false)}
+                  to="/category/ornamentaltree"
+                >
+                  سلامت گیاهان
+                </Link>
+                </li>
+
+                <li>
+                 <Link
+                  onClick={() => setIsOpen(false)}
+                  to="/category/accessories"
+                >
+                  لوازم جانبی
+                </Link>
+                </li>
             </ul>
           )}
 
@@ -108,8 +144,8 @@ function MobileMenu({ isOpen, setIsOpen }) {
 
         <div className="phone">
         <FaPhoneVolume />
-          <span>09120000000</span>
-          <span>02112345678</span>
+          <span>09194500623</span>
+          <span>09220281861</span>
         </div>
 
         <div>

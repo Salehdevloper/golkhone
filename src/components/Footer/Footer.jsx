@@ -22,7 +22,7 @@ function Footer() {
 
   return (
 
-    <footer className="footer">
+    <footer className="footer" id="footer">
 
       <div className="container">
 
@@ -117,7 +117,7 @@ function Footer() {
 
               <span>
 
-                0912 123 4567
+                09194500623
 
               </span>
 
@@ -129,13 +129,13 @@ function Footer() {
 
               <span>
 
-                021-12345678
+                09220281861
 
               </span>
 
             </div>
 
-            <div className="footerInfo">
+            {/* <div className="footerInfo">
 
               <MdEmail />
 
@@ -145,7 +145,7 @@ function Footer() {
 
               </span>
 
-            </div>
+            </div> */}
 
             <div className="footerInfo">
 
@@ -166,8 +166,7 @@ function Footer() {
 
               <span>
 
-                تهران، خیابان ولیعصر،
-                پلاک ۱۲۵
+                جاده مخصوص تهران / کرج بعد از مترو اتمسفر لاین تندرو نمایشگاه گل و گیاه الیا
 
               </span>
 
@@ -187,19 +186,19 @@ function Footer() {
 
             <div className="footerSocial">
 
-              <a href="#">
+              <a href="https://instagram.com/golestane_elia" target="_blank">
 
                 <FaInstagram />
 
               </a>
 
-              <a href="#">
+              <a href="https://t.me/@Golestane_elia" target="_blank">
 
                 <FaTelegram />
 
               </a>
 
-              <a href="#">
+              <a href="https://wa.me/989194500623" target="_blank">
 
                 <FaWhatsapp />
 
@@ -211,7 +210,7 @@ function Footer() {
 
               <iframe
                 title="map"
-                src="https://maps.google.com/maps?q=tehran&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                 src="https://balad.ir/embed?p=3nk3odaGSAJAk2"
                 loading="lazy"
               />
 

@@ -1,0 +1,419 @@
+/* ================================
+   ORDER SECTION
+================================ */
+
+.orderSection {
+  width: 100%;
+  padding: 70px 0 80px;
+}
+
+.orderSection .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #f1f7f2;
+  border-radius: 28px;
+  padding: 55px 60px;
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   DESCRIPTION
+================================ */
+
+.orderDescription {
+  max-width: 600px;
+  margin: 0 auto 38px;
+
+  text-align: center;
+
+  color: #777;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+
+/* ================================
+   CARDS
+================================ */
+
+.orderCards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+
+/* ================================
+   SINGLE CARD
+================================ */
+
+.orderCard {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  min-height: 120px;
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+  border: 1px solid #e3ebe4;
+  border-radius: 20px;
+
+  text-decoration: none;
+  color: inherit;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.orderCard:hover {
+  transform: translateY(-6px);
+
+  border-color: #b9d3bd;
+
+  box-shadow: 0 18px 40px rgba(48, 77, 29, 0.1);
+}
+
+
+/* ================================
+   ICON
+================================ */
+
+.orderIcon {
+  width: 58px;
+  height: 58px;
+
+  min-width: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 17px;
+
+  background: #e8f3ea;
+
+  font-size: 29px;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+.orderCard:hover .orderIcon {
+  transform: scale(1.08);
+}
+
+.whatsappCard .orderIcon {
+  color: #25d366;
+}
+
+.telegramCard .orderIcon {
+  color: #229ed9;
+}
+
+.instagramCard .orderIcon {
+  color: #d9467a;
+}
+
+
+/* ================================
+   CARD CONTENT
+================================ */
+
+.orderContent {
+  min-width: 0;
+  flex: 1;
+}
+
+.orderContent span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #8b8b8b;
+
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.orderContent h3 {
+  margin: 0;
+
+  color: #304d1d;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  direction: ltr;
+  text-align: right;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.orderContent p {
+  margin: 5px 0 0;
+
+  color: #888;
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* ================================
+   ARROW
+================================ */
+
+.orderArrow {
+  width: 34px;
+  height: 34px;
+
+  min-width: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: auto;
+
+  border-radius: 50%;
+
+  background: #f0f6f1;
+
+  color: #659e38;
+
+  font-size: 13px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.orderCard:hover .orderArrow {
+  background: #659e38;
+  color: #ffffff;
+  transform: translateX(-4px);
+}
+
+
+/* ================================
+   WHATSAPP
+================================ */
+
+.whatsappCard:hover {
+  border-color: rgba(37, 211, 102, 0.35);
+}
+
+
+/* ================================
+   TELEGRAM
+================================ */
+
+.telegramCard:hover {
+  border-color: rgba(34, 158, 217, 0.35);
+}
+
+
+/* ================================
+   INSTAGRAM
+================================ */
+
+.instagramCard:hover {
+  border-color: rgba(217, 70, 122, 0.35);
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .orderSection {
+    padding: 60px 0 70px;
+  }
+
+  .orderSection .container {
+    width: 94%;
+    padding: 45px 35px;
+  }
+
+  .orderCards {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .orderCard {
+    min-height: 105px;
+  }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .orderSection {
+    padding: 45px 0 55px;
+  }
+
+  .orderSection .container {
+    width: 94%;
+    padding: 35px 18px;
+
+    border-radius: 23px;
+  }
+
+
+  /* TITLE */
+
+  .orderTitle {
+    gap: 10px;
+
+    margin-bottom: 10px;
+  }
+
+  .orderTitle h2 {
+    font-size: 25px;
+  }
+
+  .orderTitle span {
+    padding: 7px 14px;
+
+    font-size: 11px;
+  }
+
+
+  /* DESCRIPTION */
+
+  .orderDescription {
+    margin-bottom: 25px;
+
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+
+  /* CARDS */
+
+  .orderCards {
+    gap: 12px;
+  }
+
+  .orderCard {
+    min-height: 92px;
+
+    padding: 14px;
+
+    gap: 12px;
+
+    border-radius: 17px;
+  }
+
+
+  /* ICON */
+
+  .orderIcon {
+    width: 48px;
+    height: 48px;
+
+    min-width: 48px;
+
+    border-radius: 14px;
+
+    font-size: 24px;
+  }
+
+
+  /* CONTENT */
+
+  .orderContent span {
+    font-size: 10px;
+    margin-bottom: 3px;
+  }
+
+  .orderContent h3 {
+    font-size: 14px;
+  }
+
+  .orderContent p {
+    margin-top: 3px;
+    font-size: 11px;
+  }
+
+
+  /* ARROW */
+
+  .orderArrow {
+    width: 30px;
+    height: 30px;
+
+    min-width: 30px;
+
+    font-size: 11px;
+  }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+
+  .orderSection .container {
+    width: 94%;
+    padding: 30px 14px;
+  }
+
+  .orderTitle {
+    gap: 7px;
+  }
+
+  .orderTitle h2 {
+    font-size: 22px;
+  }
+
+  .orderTitle span {
+    padding: 6px 11px;
+    font-size: 10px;
+  }
+
+  .orderDescription {
+    font-size: 11px;
+  }
+
+  .orderCard {
+    padding: 12px;
+  }
+
+  .orderIcon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .orderContent h3 {
+    font-size: 13px;
+  }
+
+  .orderArrow {
+    display: none;
+  }
+}

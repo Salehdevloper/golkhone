@@ -4,6 +4,7 @@ import BestSeller from "../components/BestSeller/BestSeller";
 import Features from "../components/Features/Features"
 import Faq from "../components/FAQ/FAQ"
 import Blog from "../components/Blog/Blog"
+import OrderSection from "../components/OrderSection/OrderSection";
 
 function Home() {
   return (
@@ -16,6 +17,7 @@ function Home() {
    <Features />
    <Faq />
    <Blog />
+   <OrderSection />
     </>
   );
 }
